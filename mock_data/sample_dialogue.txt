@@ -1,0 +1,18 @@
+# Sample dialogue used to demo long-horizon retention.
+# Feed lines one at a time into `main.py`.
+
+Hi, my name is Priya and I'm planning a trip to Kyoto in November.
+I'll be traveling with my partner Arjun. We both prefer vegetarian food.
+We have a budget of about 2500 USD for 7 nights, excluding flights.
+Please remember we are interested in temples and traditional crafts.
+We don't want any nightlife recommendations.
+Could you suggest neighborhoods to stay in based on what I told you?
+What is my partner's name again?
+What was my budget?
+Add a constraint: we want walking distance to a JR station.
+Suggest a 3-day itinerary respecting all constraints so far.
+We'd like to add a day trip to Nara — adjust the itinerary.
+Recap every constraint you currently know about our trip.
+On day 2, replace the morning activity with a tea ceremony.
+What day did the tea ceremony end up on?
+Summarize the final plan in five bullet points.
